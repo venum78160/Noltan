@@ -1,32 +1,28 @@
 {
-  "version": "3.5.0",
+  "version": "3.5.1",
   "niveau": "normale",
   "url": "https://github.com/venum78160/Noltan/releases/latest",
-  "url_exe": "https://github.com/venum78160/Noltan/releases/download/v3.5.0/Noltan-Installation.exe",
-  "sha256": "64861a681a517d2dfbbffc09fcf590600c5c5f6ffb72e67e4fcb17cc37a7bf3e",
-  "taille": 97955552,
-  "notes": "release: Noltan 3.5.0 — Noltan devient payant : dernière semaine gratuite jusqu'au 07/12/2026, activation par code, e-mail d'abonnement pré-rédigé, échéance annoncée [minor]",
+  "url_exe": "https://github.com/venum78160/Noltan/releases/download/v3.5.1/Noltan-Installation.exe",
+  "sha256": "6d301b7b94e218bd95741da807e2c1b71732c8562af20a101db2181025874b3c",
+  "taille": 97962320,
+  "notes": "release: Noltan 3.5.1 — le relais ne remplit plus le Drive : dépôts à répétition corrigés, fiches livrées hors du relais, « déjà supprimé » reconnu chez Google",
   "retirees": [],
   "notes_maj": {
-    "version": "3.5.0",
-    "date": "2026-11-30",
-    "intro": "Noltan devient payant. Cette version vous garde toutes les fonctionnalités gratuitement jusqu’au 7 décembre, et c’est elle qui permet d’activer votre abonnement : d’ici là, contactez-nous. Vos dossiers, eux, restent toujours accessibles.",
+    "version": "3.5.1",
+    "date": "2026-12-02",
+    "intro": "Une correction importante si vous utilisez « Mes deux ordinateurs » : le relais ne remplit plus votre Drive.",
     "points": [
       {
-        "t": "nouveau",
-        "titre": "Contactez-nous en un clic pour vous abonner"
+        "t": "corrige",
+        "titre": "Le relais ne sature plus votre Drive"
       },
       {
-        "t": "nouveau",
-        "titre": "Activez Noltan avec votre code"
+        "t": "corrige",
+        "titre": "Vos fiches Stellium restent à jour après une reprise"
       },
       {
-        "t": "mieux",
-        "titre": "Sans abonnement, vos dossiers restent à vous"
-      },
-      {
-        "t": "mieux",
-        "titre": "Noltan vous prévient avant la fin de votre abonnement"
+        "t": "corrige",
+        "titre": "Un rendez-vous déjà retiré de votre agenda Google n’est plus réessayé sans fin"
       }
     ]
   }
